@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24389631.svg)](https://doi.org/10.5281/zenodo.24389631)
 
 Code, protocols and run records for *Revive What Pays: Evidence-Weighted Net-Gain Revival for Mini-Batch k-Means*
-(Eyal Weiss, 2026). **The paper will appear on arXiv within a few days; this README will then link it.**
+(Eyal Weiss, 2026; [arXiv:2611.36708](https://arxiv.org/abs/2611.36708)).
 
 [e-means](https://arxiv.org/abs/2611.09501) (FAISS, `faiss.contrib.e_means`) periodically moves the centres of rarely
 used clusters to split large ones (*revival*). FAISS [pull request #5915](https://github.com/facebookresearch/faiss/pull/5915)
@@ -125,12 +125,17 @@ The code and data are archived on Zenodo: version 1.1.0, [10.5281/zenodo.2445217
 version 1.0.0, [10.5281/zenodo.24389632](https://doi.org/10.5281/zenodo.24389632); all versions,
 [10.5281/zenodo.24389631](https://doi.org/10.5281/zenodo.24389631).
 
+If you use this code or its results, please cite the paper ([arXiv:2611.36708](https://arxiv.org/abs/2611.36708)):
+
 ```bibtex
 @misc{weiss2026netgain,
-  title  = {Revive What Pays: Evidence-Weighted Net-Gain Revival for Mini-Batch k-Means},
-  author = {Weiss, Eyal},
-  year   = {2026},
-  note   = {arXiv identifier to be added}
+  title         = {Revive What Pays: Evidence-Weighted Net-Gain Revival for Mini-Batch k-Means},
+  author        = {Weiss, Eyal},
+  year          = {2026},
+  eprint        = {2611.36708},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2611.36708}
 }
 ```
 
